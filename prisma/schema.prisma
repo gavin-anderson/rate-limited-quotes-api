@@ -11,7 +11,6 @@ model Quote {
   id        Int      @id @default(autoincrement())
   text      String
   author    String?
-  source    String?
   createdAt DateTime @default(now())
 
   @@index([createdAt])
