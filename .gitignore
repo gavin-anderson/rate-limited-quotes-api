@@ -60,3 +60,5 @@ coverage/
 # Redis dump (if any)
 # ------------------------
 dump.rdb
+
+/src/generated/prisma
